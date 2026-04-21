@@ -32,6 +32,7 @@ Atualmente atuo como Instrutor de TI e desenvolvedor de soluções personalizada
 ### 📫 Como me encontrar
 
 * 📍 Atualmente em Manaus/AM
-* 💼 [Meu LinkedIn](www.linkedin.com/in/thiago-monteiro-dos-santos-4b0761178)## Hi there 👋
+* 💼 [Meu LinkedIn](www.linkedin.com/in/thiago-monteiro-dos-santos-4b0761178)
+
 
 
