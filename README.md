@@ -24,7 +24,7 @@ Atualmente atuo como Instrutor de TI e desenvolvedor de soluções personalizada
 
 ### 📈 Estatísticas do GitHub
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=425tomake&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=seu-usuario&show_icons=true&theme=radical)   
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=425tomake&layout=compact&theme=tokyonight)
 
 ---
